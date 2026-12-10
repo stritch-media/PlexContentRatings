@@ -1734,5 +1734,195 @@
         "ratingKey": "2802873"
       }
     ]
+  },
+  "tmdb:286617": {
+    "title": "Tip Toe",
+    "year": 2026,
+    "type": "show",
+    "rating": "TV-MA",
+    "source": "streamer",
+    "confidence": "high",
+    "rationale": "Streamer: Starz US (exclusive US carrier) lists TV-MA; violent neighbour-feud drama, AU MA15+ / BR 18 agree.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "TV Shows",
+        "ratingKey": "116700"
+      }
+    ]
+  },
+  "tmdb:1458249": {
+    "title": "Unbearable Christmas",
+    "year": 2026,
+    "type": "movie",
+    "rating": "TV-14",
+    "source": "streamer",
+    "confidence": "high",
+    "rationale": "Streamer: Peacock lists TV-14 (no descriptors shown); family road-trip holiday comedy.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "4K Movies",
+        "ratingKey": "116951"
+      },
+      {
+        "server": "Home",
+        "library": "4K Movies",
+        "ratingKey": "2834874"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2834873"
+      }
+    ]
+  },
+  "tmdb:110732": {
+    "title": "BTK: Chasing a Serial Killer",
+    "year": 2020,
+    "type": "show",
+    "rating": "TV-14",
+    "source": "official-tv",
+    "confidence": "high",
+    "rationale": "Official: Investigation Discovery series rated TV-14 on Apple TV and on the discovery+/ID/Philo listings; true-crime doc on Dennis Rader's murders.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "TV Shows",
+        "ratingKey": "117078"
+      }
+    ]
+  },
+  "tmdb:862476": {
+    "title": "Earth's Greatest Enemy",
+    "year": 2025,
+    "type": "movie",
+    "rating": "TV-MA",
+    "source": "streamer",
+    "confidence": "low",
+    "rationale": "UNVERIFIED: only JustWatch US shows TV-MA (probably Fandango at Home metadata). Apple TV says Unrated, and Plex/Fandango pages show none. Political documentary; Yidio 18+.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "116777"
+      }
+    ]
+  },
+  "tmdb:339992": {
+    "title": "Hunting Alice Bell",
+    "year": 2026,
+    "type": "show",
+    "rating": "TV-MA",
+    "source": "estimated",
+    "confidence": "medium",
+    "rationale": "Estimated TV-MA: Channel 4 episode guidance lists strong and offensive language throughout, violence, scenes of a sexual nature, drugs and suicide references; serial-killer thriller.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "TV Shows",
+        "ratingKey": "117330"
+      }
+    ]
+  },
+  "tmdb:1629109": {
+    "title": "Unholy Night",
+    "year": 2026,
+    "type": "movie",
+    "rating": "R",
+    "source": "estimated",
+    "confidence": "medium",
+    "rationale": "Estimated R: Evil Dead-style horror-comedy with moderate gore kills, profanity and some nudity/sex per reviews; AMC+ (via Philo) flags 'Adult Situations'; FSK 16.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "117247"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2853161"
+      }
+    ]
+  },
+  "tmdb:1755291": {
+    "title": "NAZA",
+    "year": 2026,
+    "type": "movie",
+    "rating": "R",
+    "source": "estimated",
+    "confidence": "low",
+    "rationale": "Estimated R (low; PG-13 is the alternative): real drone footage of Gaza bombings and dead bodies (incl. dogs eating corpses), no strong language reported; GB 15 / CH 16 vs AU M / NL 12 / SG PG13.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "117244"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2853160"
+      }
+    ]
+  },
+  "tmdb:1604540": {
+    "title": "My Best Friend's Birthday",
+    "year": 1987,
+    "type": "movie",
+    "rating": "R",
+    "source": "estimated",
+    "confidence": "low",
+    "rationale": "Estimated R (low): Tarantino's amateur 1987 comedy built around a call-girl birthday gift, implied sex, a violent pimp scene and a suicide-themed comic monologue; no US carrier (YouTube only).",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "116698"
+      }
+    ]
+  },
+  "tmdb:329315": {
+    "title": "Rise of the Rockstar Chef",
+    "year": 2026,
+    "type": "show",
+    "rating": "TV-MA",
+    "source": "estimated",
+    "confidence": "low",
+    "rationale": "Estimated TV-MA (low; TV-14 if bleeped): post-watershed BBC Two doc on Ramsay/Marco Pierre White, with reviews citing 'sweary chef' and 'HR managers' nightmares' anecdotes; no violence or sex; no US carrier.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "TV Shows",
+        "ratingKey": "116425"
+      }
+    ]
+  },
+  "tmdb:340566": {
+    "title": "The Witch Farm",
+    "year": 2026,
+    "type": "show",
+    "rating": "TV-14",
+    "source": "estimated",
+    "confidence": "low",
+    "rationale": "Estimated TV-14 (low): BBC One folk-horror haunting drama with frightening scenes and a traumatic home birth; no reported gore, nudity or heavy profanity; no US carrier.",
+    "decided": "2026-12-09",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "TV Shows",
+        "ratingKey": "116725"
+      }
+    ]
   }
 }

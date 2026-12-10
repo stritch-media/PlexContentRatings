@@ -243,3 +243,33 @@ was an inference from the parent film's rating with no content evidence, and
 the user chose to leave the title unrated rather than apply a guess. New
 `data/deferred.md` tracks such titles; the skill now checks it each run.
 **Decision: keep Sonnet as default.**
+
+## 2026-12-09 — Sonnet 5 research subagents (11 titles, 2 agents: 6 movies / 5 shows)
+
+Lookup found no official US rating for any of the 11. The orchestrator (Opus 5.5)
+re-fetched every cited streamer page and fetched extra content evidence for the
+estimates.
+
+| Title | Sonnet said | Check result | Verdict |
+|---|---|---|---|
+| Unbearable Christmas | TV-14, streamer (Peacock), high | Peacock page badge reads "TV144K UHD" (= TV-14 + 4K UHD) | Agree, verified |
+| Tip Toe | TV-MA, streamer (Starz), high | Agent cited Rotten Tomatoes + a search snippet; orchestrator fetched Starz page: literal "tv-ma" | Agree, verified (agent's own evidence was weak) |
+| BTK: Chasing a Serial Killer | TV-14, official-tv, high | Agent fetched the Apple TV page (TV-14); JustWatch shows TV-14 for discovery+/ID/Philo | Agree |
+| Earth's Greatest Enemy | TV-MA, streamer, medium | **Only JustWatch shows TV-MA**; Apple TV page says "Unrated", Plex/Fandango pages show none | **Disagree on source**: JustWatch is an aggregator, not a streamer. Applied TV-MA at low confidence with user approval |
+| Hunting Alice Bell | TV-MA, estimated, low | Channel 4 episode guidance: strong/offensive language, violence, sexual scenes, drugs | Agree; confidence raised to medium |
+| Unholy Night | R, estimated, medium | Shudder page empty to fetcher; Philo/AMC+ shows "Adult Situations" only | Agree |
+| NAZA | R, estimated, low | No BBFC page found; foreign certs split (GB 15/CH 16 vs AU M/NL 12/SG PG13) | Agree, borderline (PG-13 alt) |
+| My Best Friend's Birthday | R, estimated, low | Not re-fetched | Agree, unverified |
+| Rise of the Rockstar Chef | TV-14, estimated, low | The Week review: "sweary chef", "HR managers' nightmares" anecdotes; post-watershed BBC Two | **Disagree**: changed to TV-MA (low) |
+| The Witch Farm | TV-14, estimated, low | BBC pages blocked to fetcher | Agree, unverified |
+| Making Marie Antoinette (deferred) | still deferred | MUBI still shows only "CAUTION"; BBFC 12A (infrequent strong language) is foreign, not conclusive | Agree, still deferred |
+
+**Result:** 8/10 agreed. One disagreement is a source error: the agent
+counted a JustWatch aggregator rating as `streamer` while Apple's own page
+said Unrated. The other is a TV-14 → TV-MA call on a borderline estimate.
+Neither agent read a Tubi title page, because Tubi search returned "No
+Matches" for every title, which is plausible for these releases. bbc.co.uk
+is blocked to WebFetch, so BBC iPlayer guidance labels can't be read.
+**Decision: keep Sonnet as default.** Possible prompt tweak: a JustWatch
+"Age rating" alone does not count as `streamer`; it must be confirmed on a
+streamer's own page.
