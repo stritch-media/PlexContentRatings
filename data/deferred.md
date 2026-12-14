@@ -9,4 +9,3 @@ summary as "still deferred" and write nothing. Remove the entry once rated.
 
 | Title (Year) | Key | Deferred | Why | What would settle it |
 |---|---|---|---|---|
-| Making Marie Antoinette (2026) | tmdb:1754364 | 2026-11-18 | Only evidence was a low-confidence PG-13 guess inferred from the 2006 feature's rating. MUBI (sole US carrier) shows a generic "CAUTION" label, no rating; no content guide or review describing language/nudity; Amazon MUBI-channel page returned 503. User: leave unrated until more conclusive evidence. | A literal rating on a US streamer (MUBI Amazon channel, or a later carrier), an MPA cert, or an IMDb Parents Guide / Common Sense Media entry. |

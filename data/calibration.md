@@ -273,3 +273,20 @@ is blocked to WebFetch, so BBC iPlayer guidance labels can't be read.
 **Decision: keep Sonnet as default.** Possible prompt tweak: a JustWatch
 "Age rating" alone does not count as `streamer`; it must be confirmed on a
 streamer's own page.
+
+## 2026-12-14 — Sonnet 5 research subagent (3 titles, 1 agent)
+
+Lookup returned an official R for Silent Night, Deadly Night (2025). The other 3
+went to one Sonnet agent. The orchestrator (Opus 5.5) re-fetched each cited
+streamer page with curl.
+
+| Title | Sonnet said | Check result | Verdict |
+|---|---|---|---|
+| The Decline of Western Civilization (1981) | TV-MA, streamer (Tubi/Pluto), high | Tubi page JSON-LD `contentRating":"TV-MA"` | Agree, verified |
+| Making Marie Antoinette (deferred) | PG-13, streamer (Apple TV), medium | Apple TV US page: `"displayName":"PG-13","system":"mpaa"`, reason "Inappropriate Language" | Agree, verified. First literal US rating; user approved, removed from deferred |
+| The Advent Calendar (2021) | R, estimated, medium | Apple TV page: Unrated, advisories Language/Violence/Sexual Content. Shudder page is a 3 KB JS shell, unreadable by curl too | Agree |
+
+**Result:** 3/3 agreed. The agent correctly refused to count Plex's own "Not
+Rated" display as a rating, and it checked Apple TV, which the skill's list
+of streamers doesn't name. Shudder title pages can't be read without a
+browser. **Decision: keep Sonnet as default.**

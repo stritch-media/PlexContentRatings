@@ -1924,5 +1924,93 @@
         "ratingKey": "116725"
       }
     ]
+  },
+  "tmdb:801937": {
+    "title": "Silent Night, Deadly Night",
+    "year": 2025,
+    "type": "movie",
+    "rating": "R",
+    "source": "official-mpaa",
+    "confidence": "high",
+    "rationale": "Official MPAA R (TMDB US digital/physical cert; IMDb Rated R). Slasher remake, strong bloody violence.",
+    "decided": "2026-12-14",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "4K Movies",
+        "ratingKey": "117348"
+      },
+      {
+        "server": "Home",
+        "library": "4K Movies",
+        "ratingKey": "2857770"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2857772"
+      }
+    ]
+  },
+  "tmdb:21137": {
+    "title": "The Decline of Western Civilization",
+    "year": 1981,
+    "type": "movie",
+    "rating": "TV-MA",
+    "source": "streamer",
+    "confidence": "high",
+    "rationale": "Streamer: Tubi and Pluto TV both list TV-MA (punk doc; profanity, drug/alcohol use). Orchestrator confirmed Tubi page.",
+    "decided": "2026-12-14",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "117439"
+      }
+    ]
+  },
+  "tmdb:1754364": {
+    "title": "Making Marie Antoinette",
+    "year": 2026,
+    "type": "movie",
+    "rating": "PG-13",
+    "source": "streamer",
+    "confidence": "medium",
+    "rationale": "Streamer: Apple TV US page shows PG-13 (MPAA system), advisory 'Inappropriate Language'. ScreenWise reports infrequent f-words, no nudity or violence. Foreign: Alberta PG, BBFC 12A. Was deferred; this is the first literal US rating found.",
+    "decided": "2026-12-14",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "116412"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2807448"
+      }
+    ]
+  },
+  "tmdb:762079": {
+    "title": "The Advent Calendar",
+    "year": 2021,
+    "type": "movie",
+    "rating": "R",
+    "source": "estimated",
+    "confidence": "medium",
+    "rationale": "Estimated R: Shudder-exclusive French horror, a lot of bloodshed (CBR review). Apple TV shows Unrated with advisories for Language, Violence and Sexual Content. Foreign: DE 16, KR 15, PL 18. Shudder page unreadable.",
+    "decided": "2026-12-14",
+    "locations_applied": [
+      {
+        "server": "Remote",
+        "library": "Movies",
+        "ratingKey": "117347"
+      },
+      {
+        "server": "Home",
+        "library": "Movies",
+        "ratingKey": "2857769"
+      }
+    ]
   }
 }
